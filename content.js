@@ -108,7 +108,7 @@ window.SITE = {
         { emoji: '\uD83E\uDD1D', label: '03 \u00B7 My first creative pitch', title: 'Convincing My Parents', marker: 'pitch',
           text: 'I convinced my banking-background parents to let me study advertising. My first successful pitch, and probably my toughest audience.' },
         { emoji: '\uD83D\uDCBC', label: '04 \u00B7 From words to work', title: 'Mass Media & Agency Life',
-          text: 'Studied advertising, interned, and became a copywriter at Communicate India. My first Canva portfolio even landed me two job offers.' },
+          text: 'Studied advertising, interned, and became a copywriter. My first Canva portfolio even landed me two job offers.' },
         { emoji: '\uD83D\uDCCA', label: '05 \u00B7 Connecting the dots', title: 'Marketing & Business Analytics', marker: 'now',
           text: 'I went from asking why people choose brands to exploring what the data says about those choices. Now I\u2019m bringing both sides together through business analytics.' },
         { emoji: '\uD83D\uDC9C', label: '06 \u00B7 Off the clock', title: 'The Other Side of Me',
@@ -1625,7 +1625,7 @@ window.SITE = {
       { label: 'Work',       href: '#work'       },
       { label: 'Contact',    href: '#connect'    },
     ],
-    legal: '© 2026 Priya Hungund',
+    legal: '© 2026 Priya Hungund. All rights reserved.',
     note: 'Built with too much care',
   },
 };

@@ -512,6 +512,8 @@ button.m:hover{border-color:var(--violet);transform:translateY(-2px)}
 .foot--min{padding-top:0}
 .foot--min .foot__fine a{color:var(--lavender);text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.02em}
 .foot--min .foot__fine a:hover{color:#fff}
+.foot--min .foot__fine{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.foot__copy{font-size:12px;color:var(--lavender);opacity:.7}
 
 /* description first, then my contribution beneath it (no heading) */
 .story__intro{display:grid;gap:16px}

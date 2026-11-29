@@ -1,0 +1,109 @@
+/* ============================================================
+   02 · ABOUT — A Little About Me
+   Story chapters, certifications and the brand ticker.
+   ============================================================ */
+
+.about{padding-block:clamp(32px,4vh,56px) 0}
+.about__grid{margin-top:clamp(24px,3.5vw,40px)}
+
+/* ---------- career roadmap ---------- */
+.about__sub{font-size:var(--fs-lead);color:var(--ink-muted);margin-top:14px;max-width:52ch}
+
+/* desktop road: every position comes from a 1000 × 560 drawing */
+.roadmap{margin-top:24px}
+/* a set height rather than a ratio of the width: on wide screens a ratio
+   made the road very tall, with empty bands above and below the chapters */
+.rm-route{position:relative;height:clamp(600px,40vw,660px);max-width:100%}
+.rm-route svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rm-road{fill:none;stroke:var(--violet);stroke-width:2.5;stroke-linecap:round}
+.rm-road-next{fill:none;stroke:var(--lavender);stroke-width:2.5;stroke-dasharray:2 9;stroke-linecap:round}
+.rm-stop{position:absolute;transform:translate(-50%,-50%);width:18px;height:18px;border-radius:50%;background:var(--canvas);border:2.5px solid var(--violet);padding:0;cursor:pointer;transition:transform .3s var(--e-out)}
+.rm-stop--pitch{background:var(--lavender)}
+.rm-stop--now{background:var(--violet);box-shadow:0 0 0 7px var(--mist-deep)}
+.rm-stage{position:absolute;width:24%;transition:opacity .3s}
+.rm-stage.up{transform:translate(-50%,calc(-100% - 24px))}
+.rm-stage.down{transform:translate(-50%,24px)}
+.rm-eb{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--violet);font-weight:500;display:flex;gap:6px;align-items:center;line-height:1.4}
+.rm-emo{font-size:14px;letter-spacing:0}
+.rm-stage h3{font-size:clamp(14px,1.35vw,16.5px);font-weight:600;letter-spacing:-.01em;color:var(--ink);line-height:1.25;margin-top:4px}
+.rm-stage p{font-size:clamp(12px,1.05vw,13.5px);line-height:1.55;color:var(--ink-body);margin-top:6px}
+/* one short line per sentence, with a little air between them */
+.rm-stage p span,.rm-item p span{display:block}
+.rm-stage p span + span,.rm-item p span + span{margin-top:3px}
+.rm-bridge{position:absolute;transform:translate(-50%,-50%);max-width:14%;text-align:center;font-size:clamp(11px,.95vw,12.5px);font-style:italic;line-height:1.35;color:var(--violet);background:var(--canvas);border:1px solid var(--lavender-pale);border-radius:10px;padding:5px 9px;transition:opacity .3s}
+/* hover or keyboard focus: one stage forward, the rest step back */
+.rm-route.is-focus .rm-stage,.rm-route.is-focus .rm-bridge{opacity:.32}
+.rm-route.is-focus .rm-stage.on{opacity:1}
+.rm-route .rm-stop.on{transform:translate(-50%,-50%) scale(1.25)}
+
+/* phones and narrow windows: the road runs top to bottom */
+.rm-list{display:none;margin:26px 0 46px 8px;padding-left:24px;border-left:2px solid var(--violet);position:relative}
+.rm-list::after{content:'';position:absolute;left:-2px;bottom:-34px;height:34px;border-left:2px dashed var(--lavender)}
+.rm-item{position:relative;padding-bottom:4px}
+.rm-item::before{content:'';position:absolute;left:-34px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--canvas);border:2.5px solid var(--violet)}
+.rm-item.pitch::before{background:var(--lavender)}
+.rm-item.now::before{background:var(--violet);box-shadow:0 0 0 5px var(--mist-deep)}
+.rm-item .rm-emo{font-size:13px;margin-right:5px}
+.rm-item h3{font-size:15.5px;font-weight:600;color:var(--ink);line-height:1.3;margin-top:2px}
+.rm-item p{font-size:13.5px;line-height:1.55;color:var(--ink-body);margin-top:5px}
+.rm-vbridge{font-size:12.5px;font-style:italic;color:var(--violet);padding:12px 0 16px}
+
+
+.about__side{display:grid;gap:clamp(34px,4.5vh,56px);align-content:start}
+.about__intro{display:grid;gap:14px;max-width:62ch}
+.about__intro p{font-size:1.0625rem;line-height:1.7;color:var(--ink-body);text-wrap:pretty}
+
+/* ---------- certifications ----------
+   filled cards sit on mist; an empty slot (preview
+   only) is dashed so it reads as space waiting to be filled */
+.certs__t{font-size:var(--fs-h3);font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.certs__list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-top:20px}
+.cert{display:grid;gap:6px;align-content:start;padding:16px 18px;border-radius:12px;background:var(--mist);border:1px solid var(--lavender-pale)}
+.cert b{font-size:.95rem;font-weight:600;line-height:1.35;color:var(--ink)}
+.cert span{font-size:.8125rem;color:var(--ink-muted);line-height:1.4}
+.cert__v{justify-self:start;margin-top:2px;font-size:.75rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--violet);text-decoration:underline;text-decoration-color:var(--lavender);text-underline-offset:3px}
+.cert__v:hover{text-decoration-color:var(--violet)}
+.cert__v i{font-style:normal}
+.cert--empty{background:transparent;border:1.5px dashed var(--lavender)}
+.cert--empty i{font-style:normal;font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--violet)}
+.cert--empty b{color:var(--ink-muted);font-weight:500}
+
+/* ---------- full-width brand ticker ---------- */
+.ticker{
+  margin-top:clamp(40px,5vh,64px);
+  width:100%;overflow:hidden;
+  border-block:1px solid var(--lavender-pale);
+  background:var(--mist);
+  padding-block:clamp(18px,2.4vh,26px);
+  /* fade the edges so brands arrive and leave rather than being cut */
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+}
+.ticker__track{
+  display:flex;width:max-content;
+  animation:tick var(--tick-dur,90s) linear infinite;
+  will-change:transform;
+}
+.ticker:hover .ticker__track{animation-play-state:paused}
+.ticker__set{display:flex}
+.ticker__set span{
+  display:inline-flex;align-items:center;white-space:nowrap;
+  font-size:clamp(.875rem,.8rem + .3vw,1rem);font-weight:500;letter-spacing:-.01em;
+  color:var(--ink-body);
+}
+.ticker__set span::after{
+  content:'\00B7';margin-inline:clamp(18px,2.2vw,34px);
+  color:var(--lavender);font-weight:400;
+}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+@media (max-width:1180px){
+  .rm-route{display:none}
+  .rm-list{display:grid}
+}
+@media (max-width:1023px){
+  .certs__list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  .ticker__track{animation:none}
+}

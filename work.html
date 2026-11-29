@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Work — Priya Hungund</title>
+<meta name="description" content="Priya Hungund — a curious marketer working across creative marketing, copywriting, research, analytics and AI. MS Business Analytics at WPI, former Ogilvy intern.">
+<meta name="author" content="Priya Hungund">
+<meta name="theme-color" content="#F7EDFF">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Priya Hungund — Marketing · Analytics · AI">
+<meta property="og:description" content="My ABC of Marketing? Always Be Curious.">
+<meta property="og:image" content="assets/img/portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Priya Hungund — Marketing · Analytics · AI">
+<meta name="twitter:description" content="My ABC of Marketing? Always Be Curious.">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<!-- the project pages: Explore My Work and every project write-up.
+     The home page is index.html. -->
+<link rel="stylesheet" href="css/base.css?v=10">
+<link rel="stylesheet" href="css/work.css?v=47">
+<link rel="stylesheet" href="css/project.css?v=8">
+<link rel="stylesheet" href="css/footer.css?v=6">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Priya Hungund",
+  "jobTitle": "Marketing · Analytics · AI",
+  "email": "mailto:hungundp99@gmail.com",
+  "telephone": "+15089269464",
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Worcester Polytechnic Institute" },
+    { "@type": "CollegeOrUniversity", "name": "MET Institute of Mass Media, Mumbai" }
+  ],
+  "sameAs": ["https://www.linkedin.com/in/priya-hungund-6134a922b/"]
+}
+</script>
+</head>
+
+<body>
+
+<a class="skip" href="#work">Skip to content</a>
+
+<!-- ============ NAV (same pill nav as the home page) ============ -->
+<header class="snav"><div class="snav__in"><a class="snav__name" href="index.html">Priya Hungund</a><a class="snav__home" href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#work">Work</a><a class="snav__cta" href="index.html#contact">Contact</a></div></header>
+
+<main id="main">
+
+  <!-- ============ PROJECT INDEX ============ -->
+  <section class="work" id="work" data-theme="light">
+    <div class="wrap">
+      <div class="ex__head">
+        <h2 class="ex__t" data-sc-headline></h2>
+        <!-- back to the page the visitor came from (the home page) -->
+        <button type="button" class="ex__close" data-close-work aria-label="Close and go back">Close <span aria-hidden="true">&times;</span></button>
+      </div>
+      <!-- category cards → brand / project tiles → gallery,
+           all drawn from content.js → showcase + work -->
+      <div class="ex__list" data-cats></div>
+      <div class="ex__stage" data-stage aria-live="polite"></div>
+      <p class="ex__preview" data-preview hidden>Preview mode: drafts and empty media slots are showing. Visitors don’t see these.</p>
+    </div>
+  </section>
+
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot foot--min" data-theme="deep">
+  <div class="wrap foot__legal">
+    <p class="foot__fine"><a href="index.html">&larr; Back to home</a></p>
+    <button class="foot__top" data-top>Back to top &uarr;</button>
+  </div>
+</footer>
+
+<!-- ============ MEDIA VIEWER ============ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Media viewer" hidden>
+  <div class="lb__bar">
+    <span class="lb__pos mono" data-lb-pos></span>
+    <span class="lb__tools">
+      <button class="lb__zoom" type="button" data-lb-zoom aria-pressed="false">View larger</button>
+      <button class="lb__close" type="button" data-lb-close>Close <i aria-hidden="true">&times;</i></button>
+    </span>
+  </div>
+  <div class="lb__stage" data-lb-stage></div>
+  <p class="lb__cap" data-lb-cap></p>
+  <button class="lb__nav lb__nav--prev" type="button" data-lb-prev aria-label="Previous item">&larr;</button>
+  <button class="lb__nav lb__nav--next" type="button" data-lb-next aria-label="Next item">&rarr;</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="content.js?v=44" defer></script>
+<!-- shared helpers, the project pages, the media viewer, then start-up -->
+<script src="js/core.js?v=3" defer></script>
+<script src="js/work.js?v=52" defer></script>
+<script src="js/project.js?v=8" defer></script>
+<script src="js/work-page.js?v=6" defer></script>
+</body>
+</html>

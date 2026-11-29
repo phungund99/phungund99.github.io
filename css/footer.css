@@ -1,0 +1,23 @@
+/* ============================================================
+   06 · FOOTER
+   Dark purple strip at the bottom of the page.
+   ============================================================ */
+
+/* three groups: name · pages · contact, then one fine-print row */
+.foot{background:var(--deep);color:var(--ink-on-deep);padding-top:clamp(36px,4vw,52px);position:relative;overflow:hidden}
+.foot__in{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:var(--sp-md);padding-bottom:clamp(24px,2.6vw,32px)}
+.foot__name{font-family:var(--f-disp);font-size:clamp(1.125rem,1rem + .4vw,1.25rem);font-weight:600;letter-spacing:-.02em}
+.foot__nav,.foot__contact{display:grid;gap:10px;align-content:start}
+.foot__nav a,.foot__contact a{text-decoration:none;font-size:clamp(.8125rem,.75rem + .15vw,.875rem);line-height:1.5;color:var(--ink-on-deep-mut);transition:color .25s;justify-self:start;border-bottom:1px solid transparent}
+.foot__nav a:hover,.foot__contact a:hover{color:var(--ink-on-deep);border-color:var(--lavender)}
+.foot__legal{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding-block:20px;border-top:1px solid var(--deep-line);color:var(--ink-on-deep-mut);position:relative;z-index:2}
+/* copyright and the note sit together, as one line of fine print */
+.foot__fine{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:clamp(.6875rem,.65rem + .1vw,.75rem);letter-spacing:.04em;line-height:1.5}
+.foot__dot{color:var(--lavender)}
+.foot__top{font:inherit;padding:0;font-size:clamp(.75rem,.7rem + .1vw,.8125rem);font-weight:500;letter-spacing:.04em;color:var(--lavender)}
+
+@media (max-width:767px){
+  /* name across the top, pages and contact side by side beneath it */
+  .foot__in{grid-template-columns:1fr 1fr;gap:28px 20px}
+  .foot__id{grid-column:1 / -1}
+}

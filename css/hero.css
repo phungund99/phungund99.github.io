@@ -1,0 +1,73 @@
+/* ============================================================
+   01 · HERO — My ABC of Marketing
+   Landing page: name, headline, buttons and photo.
+   ============================================================ */
+
+/* as tall as its content (at most a full screen), so a tall window
+   doesn't leave an empty band before the next section */
+.hero{position:relative;min-height:min(100svh,720px);display:flex;align-items:center;padding-top:clamp(108px,14vh,140px);padding-bottom:clamp(40px,5vh,64px);overflow:hidden}
+.hero__bloom{position:absolute;top:46%;left:52%;width:min(1100px,110vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(200,162,216,.32),rgba(200,162,216,0) 62%);pointer-events:none}
+/* the text column never narrows enough to wrap the bottom line */
+.hero__in{position:relative;display:grid;grid-template-columns:minmax(min(100%,560px),1fr) minmax(0,1fr);gap:clamp(32px,4.5vw,72px);align-items:center}
+.hero__text{min-width:0}
+/* photo (or its placeholder) beside the text — moved here from About */
+.hero__photo{margin:0}
+.hero__frame{
+  position:relative;overflow:hidden;border-radius:var(--r-lg);
+  background:var(--mist);aspect-ratio:4/3;box-shadow:var(--sh-md);
+}
+.hero__frame::after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(109,58,140,.12);border-radius:var(--r-lg);pointer-events:none}
+.hero__frame img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+
+/* placeholder until a photo is supplied */
+.hero__frame.is-empty{box-shadow:none;border:1.5px dashed var(--lavender);display:grid;place-content:center}
+.hero__frame.is-empty::after{display:none}
+.hero__ph{display:grid;justify-items:center;gap:9px;text-align:center;padding:clamp(14px,2vw,22px)}
+.hero__ph svg{width:28px;height:28px;color:var(--violet);opacity:.8}
+.hero__ph span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--violet);font-weight:500}
+.hero__ph small{font-size:.7rem;line-height:1.5;color:var(--ink-muted)}
+.hero__ph b{font-weight:500;color:var(--ink-body)}
+.hero__photo figcaption{margin-top:12px;color:var(--ink-muted)}
+/* Sizes at 1440px: name 45 (the shared title size) · role 14 · introduction 21 */
+.hero__name{font-size:var(--fs-title);font-weight:600;letter-spacing:-.02em;color:var(--ink);line-height:1.15}
+.hero__role{font-size:clamp(.8125rem,.98vw,.875rem);color:var(--ink-muted);margin-top:12px;letter-spacing:.16em;font-weight:400}
+.hero__h1{
+  font-size:var(--fs-hero);font-weight:400;
+  line-height:1.3;letter-spacing:-.02em;color:var(--ink);
+  max-width:24ch;text-wrap:balance;margin-top:clamp(30px,4.5vh,50px);
+}
+/* line 2 is the accent, and carries its own larger size */
+.hero__h1 .em{
+  display:inline-block;font-weight:600;
+  font-size:clamp(1.75rem,2.65vw,2.375rem);
+  line-height:1.35;letter-spacing:-.02em;
+}
+.hero__sub{font-size:clamp(1.0625rem,.9rem + .55vw,1.3125rem);line-height:1.6;color:var(--ink-body);max-width:46ch;margin-top:var(--sp-md);text-wrap:pretty}
+/* statistics under the introduction: one row of four, label on top,
+   number counts up beneath */
+.counters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--lavender-pale)}
+.counter{padding:18px clamp(12px,2vw,24px);border-right:1px solid var(--lavender-pale)}
+.counter:first-child{padding-left:0}
+.counter:last-child{border-right:0}
+.counter__l{font-size:.8125rem;font-weight:600;letter-spacing:.01em;color:var(--ink-muted);line-height:1.3;text-transform:uppercase}
+.counter__v{font-size:clamp(1.45rem,2.6vw,2.2rem);font-weight:600;line-height:1;letter-spacing:-.02em;color:var(--violet);font-variant-numeric:tabular-nums;margin-top:8px}
+
+.hero .counters{margin-top:28px;max-width:600px}
+.hero .counter{padding-block:14px}
+/* a soft lavender marker stroke behind a few words; the text colour stays */
+.hero__sub mark{color:inherit;background:linear-gradient(100deg,rgba(200,162,216,0) 0,rgba(200,162,216,.5) 2%,rgba(200,162,216,.42) 96%,rgba(200,162,216,0) 100%) 0 70%/100% 58% no-repeat;padding:0 .12em;margin:0 -.04em;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero__ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+/* one line at desktop — no max-width forcing a wrap */
+.hero__bottom{font-style:italic;font-weight:400;font-size:clamp(.95rem,1.15vw,1.0625rem);color:var(--violet);margin-top:var(--sp-lg);line-height:1.55}
+
+@media (max-width:899px){
+  .hero__in{grid-template-columns:1fr;gap:clamp(36px,6vh,56px)}
+}
+@media (max-width:767px){
+  .hero{min-height:94svh;padding-top:126px}
+  .counters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .counter:nth-child(2){border-right:0}
+  .counter:nth-child(-n+2){border-bottom:1px solid var(--lavender-pale)}
+  .counter:nth-child(3){padding-left:0}
+  .hero__ctas{flex-direction:column;align-items:stretch}
+}

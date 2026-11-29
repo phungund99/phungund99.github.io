@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.500
+The demo opens on the sign-in screen of the WPI Business School Digital Academic Adviser. The student enters Demo Mode.
+
+2
+00:00:07.500 --> 00:00:11.000
+The adviser greets the student and suggests a few starter questions.
+
+3
+00:00:11.000 --> 00:00:19.500
+The student says they are enrolled in the MBA in Analytics program. The adviser replies and asks what they need help with.
+
+4
+00:00:19.500 --> 00:00:27.500
+The student asks which courses they still need to complete. The adviser checks for a transcript, finds none, and asks for a PDF upload.
+
+5
+00:00:27.500 --> 00:00:33.000
+The student says they have no transcript to hand, but have completed all the core courses.
+
+6
+00:00:33.000 --> 00:00:41.000
+The adviser searches the program database and lists what is left: two required capstone courses and two specializations.
+
+7
+00:00:41.000 --> 00:00:48.500
+Next question: the specialization in Applied Business Analytics. The adviser starts a course search.
+
+8
+00:00:48.500 --> 00:01:03.000
+It lists the five course options, with a description and instructor for each. The student must choose three.
+
+9
+00:01:03.000 --> 00:01:10.000
+The student asks whether any of these courses run next semester. The adviser reads the course schedule.
+
+10
+00:01:10.000 --> 00:01:18.000
+It shows which courses are offered in Fall 2025 and which in Spring 2026, and reminds the student that schedules can change.
+
+11
+00:01:18.000 --> 00:01:31.000
+The student asks how FIN 540 Financial Analytics differs from MKT 568 Marketing Analytics. The adviser looks up both courses.
+
+12
+00:01:31.000 --> 00:01:46.000
+It compares them side by side in a table: domain, objective, core methods and delivery format.
+
+13
+00:01:46.000 --> 00:01:51.500
+The student thanks the adviser and ends the chat.
+
+14
+00:01:51.500 --> 00:01:57.500
+The End Chat Session screen counts 15 messages, 7 questions and 8 responses, then generates an AI summary.
+
+15
+00:01:57.500 --> 00:02:12.700
+The session downloads as a PDF report: a summary of the advice, followed by the full conversation.

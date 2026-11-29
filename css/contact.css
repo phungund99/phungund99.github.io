@@ -1,0 +1,36 @@
+/* ============================================================
+   05 · CONTACT — Let’s talk
+   The closing call to action.
+   ============================================================ */
+
+.cta{background:var(--mist);padding-block:clamp(64px,9vh,104px) clamp(56px,7vh,80px);position:relative;overflow:hidden}
+.cta__bloom{position:absolute;top:50%;left:50%;width:min(900px,100vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(109,58,140,.18),transparent 62%);pointer-events:none}
+.cta__in{position:relative}
+/* wide screens: headline on the left, the contact details and parting
+   line on the right, so the right half of the section is used */
+@media (min-width:1360px){
+  .cta__in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,5vw,96px);align-items:end}
+  .cta__in>.eyebrow{grid-column:1;grid-row:1}
+  .cta__h2{grid-column:1;grid-row:2}
+  .cta__reach{grid-column:2;grid-row:2;margin-top:0;padding-bottom:8px;column-gap:clamp(18px,1.8vw,36px)}
+  .cta__quirk{grid-column:2;grid-row:3;margin-top:18px}
+}
+.cta .eyebrow{font-size:clamp(.8125rem,1vw,.9375rem);color:var(--violet);font-weight:500}
+/* two lines by design: "Like what you see?" then "Let's talk." Each
+   line stays whole, and the size scales down so it fits small screens */
+.cta__h2{font-family:var(--f-disp);font-weight:600;line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
+.cta__h2 .line{white-space:nowrap}
+/* both lines use the shared title size */
+.cta__h2{font-size:var(--fs-title)}
+.cta__h2 .em{font-weight:600}
+/* email, phone, LinkedIn and the resume: one row, the same size. Each
+   item stays whole; only a phone too narrow for all four wraps the row */
+.cta__reach{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px clamp(16px,2.6vw,40px);margin-top:clamp(32px,4vw,48px)}
+.cta__big{font-size:clamp(.875rem,.75rem + .45vw,1.125rem);font-weight:500;letter-spacing:-.01em;line-height:1.4;color:var(--ink);text-decoration:none;white-space:nowrap;border-bottom:1.5px solid var(--lavender-pale);padding-bottom:3px;transition:color .25s,border-color .25s}
+.cta__big:hover{color:var(--violet);border-color:var(--violet)}
+.cta__links a{font-size:clamp(.875rem,.75rem + .45vw,1.125rem);white-space:nowrap;line-height:1.4;font-weight:500;color:var(--violet);text-decoration:underline;text-decoration-color:var(--lavender);text-decoration-thickness:1.5px;text-underline-offset:6px;transition:text-decoration-color .25s}
+.cta__links a:hover{text-decoration-color:var(--violet)}
+.cta__links i{font-style:normal}
+.cta__nums,.cta__links{display:contents}
+/* a small parting remark, quieter than everything above it */
+.cta__quirk{font-style:italic;font-weight:400;font-size:clamp(.875rem,.8rem + .25vw,1rem);color:var(--violet);margin-top:clamp(32px,4vw,48px);line-height:1.5}

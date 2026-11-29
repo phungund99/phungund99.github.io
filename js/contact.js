@@ -21,7 +21,7 @@
     /* email and phone, large; LinkedIn and the resume as written links */
     $('[data-cta-reach]').innerHTML =
       '<a class="cta__big" href="mailto:' + esc(m.email) + '?subject=Hello%20Priya" data-cursor="link">' + esc(m.email) + '</a>' +
-      '<a class="cta__big" href="tel:' + esc(m.phoneRaw) + '" data-cursor="link">' + esc(m.phone) + '</a>';
+      (m.phone ? '<a class="cta__big" href="tel:' + esc(m.phoneRaw) + '" data-cursor="link">' + esc(m.phone) + '</a>' : '');
     $('[data-cta-links]').innerHTML =
       '<a href="' + esc(m.linkedin) + '" target="_blank" rel="noopener" data-cursor="link">' + esc(l.linkedin || 'LinkedIn') + ' <i aria-hidden="true">&nearr;</i></a>' +
       '<a href="' + esc(m.resume) + '" target="_blank" rel="noopener" data-cursor="link">' + esc(l.resume || 'Download Resume') + ' <i aria-hidden="true">&darr;</i></a>';

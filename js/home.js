@@ -154,14 +154,14 @@
   '<section class="cta" id="contact"><div class="cta__panel rv">' +
     '<h2>' + esc(S.cta.headline[0]) + '<span>' + esc(S.cta.headline[1].replace(/[{}]/g, '')) + '</span></h2>' +
     '<a class="cta__mail" href="mailto:' + esc(m.email) + '">' + esc(m.email) + '</a>' +
-    '<div class="cta__links"><a href="tel:' + esc(m.phoneRaw) + '">' + esc(m.phone) + '</a><a href="' + esc(m.linkedin) + '" target="_blank" rel="noopener">LinkedIn ↗</a>' +
+    '<div class="cta__links">' + (m.phone ? '<a href="tel:' + esc(m.phoneRaw) + '">' + esc(m.phone) + '</a>' : '') + '<a href="' + esc(m.linkedin) + '" target="_blank" rel="noopener">LinkedIn ↗</a>' +
       '<a href="' + esc(m.resume) + '" target="_blank" rel="noopener">Download Resume ↓</a></div>' +
     '<p class="cta__quip">' + esc(S.cta.quirkyLine) + '</p></div></section>' +
 
   /* 8 · footer */
   '<footer class="foot"><div><b>' + esc(m.name) + '</b></div>' +
     '<nav>' + S.footer.nav.map(function (l) { return '<a href="' + ({ '#hero': '#home', '#connect': '#contact' }[l.href] || l.href) + '">' + esc(l.label) + '</a>'; }).join('') + '</nav>' +
-    '<address><a href="mailto:' + esc(m.email) + '">' + esc(m.email) + '</a><a href="tel:' + esc(m.phoneRaw) + '">' + esc(m.phone) + '</a>' +
+    '<address><a href="mailto:' + esc(m.email) + '">' + esc(m.email) + '</a>' + (m.phone ? '<a href="tel:' + esc(m.phoneRaw) + '">' + esc(m.phone) + '</a>' : '') +
       '<a href="' + esc(m.linkedin) + '" target="_blank" rel="noopener">LinkedIn</a><a href="' + esc(m.resume) + '" target="_blank" rel="noopener">Resume</a></address>' +
     '<div class="foot__fine"><span>' + esc(S.footer.legal) + ' · ' + esc(S.footer.note) + '</span><a href="#home">Back to top ↑</a></div></footer>';
 

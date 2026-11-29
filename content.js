@@ -22,8 +22,8 @@ window.SITE = {
     name:     'Priya Hungund',
     role:     'Marketing · Analytics · AI',
     email:    'hungundp99@gmail.com',
-    phone:    '+1 508 926 9464',
-    phoneRaw: '+15089269464',
+    phone:    '',   /* kept off the public site on purpose (privacy); it stays on the resumes sent to recruiters */
+    phoneRaw: '',
     linkedin: 'https://www.linkedin.com/in/priya-hungund-6134a922b/',
     resume:   'assets/doc/Priya-Hungund-Resume.pdf',
   },
@@ -823,7 +823,7 @@ window.SITE = {
         { big: '10', label: 'posts & Reels published' },
       ],
       tasks: ['Ad & post design', 'Captions', 'Meta ads', 'Content calendar', 'Publishing'],
-      fine: 'Inquiries are form submissions Instagram labelled as leads, not qualified leads or sales. The 30% Federal Tax Credit Reel was a collaboration, so its reach was shared.',
+      fine: 'Inquiries are form submissions Instagram labeled as leads, not qualified leads or sales. The 30% Federal Tax Credit Reel was a collaboration, so its reach was shared.',
     },
 
     /* ----- AGENCY & CLIENT WORK ----- */
@@ -947,8 +947,8 @@ window.SITE = {
           { label: 'My contribution', mine: true, wide: true, items: [
             'Researched competing toddler-drink brands, their products and how they marketed themselves.',
             'Helped build the questions the research team asked mothers: what they wanted to know, what worried them and what information would help.',
-            'Sat in on focus group discussions, recording which participant raised which insight and organising the findings for the team.',
-            'Summarised consumer insights that fed into concept cards, the starting ideas for campaigns.',
+            'Sat in on focus group discussions, recording which participant raised which insight and organizing the findings for the team.',
+            'Summarized consumer insights that fed into concept cards, the starting ideas for campaigns.',
             'Researched helpful article topics for the brand\u2019s website, and contributed to early ideas and planning for a WhatsApp chatbot answering mothers\u2019 nutrition and recipe questions.',
             'Suggested ideas for social media posts.',
           ] },
@@ -973,9 +973,9 @@ window.SITE = {
       role: '',
       case: {
         challenge: 'The SWEET Center helps WPI students and staff build effective, equitable teamwork skills — but its logo said none of that.',
-        approach: 'I redesigned the mark around what the centre actually stands for: collaboration, equitable teamwork, collective problem-solving. Then I built a poster system around it for drop-in hours and appointments.',
+        approach: 'I redesigned the mark around what the center actually stands for: collaboration, equitable teamwork, collective problem-solving. Then I built a poster system around it for drop-in hours and appointments.',
         thinking: { type: 'creative', text: 'A support service’s identity has one job — make an anxious student feel like walking in is normal. That means warmth before cleverness, and clarity above all: what it is, when it’s open, how to book.' },
-        outcome: 'A redesigned logo approved by the centre’s manager, plus a set of posters covering drop-in hours, services and appointment booking.',
+        outcome: 'A redesigned logo approved by the center’s manager, plus a set of posters covering drop-in hours, services and appointment booking.',
       },
     },
 
@@ -1100,7 +1100,7 @@ window.SITE = {
       story: {
         brief: [
           { label: 'Dataset', text: '17,415 hourly bike rental records from London, covering 2015–2017.' },
-          { label: 'Business problem', text: 'Analyse rental demand patterns to understand when and under what conditions demand changes, helping inform operations and resource allocation.' },
+          { label: 'Business problem', text: 'Analyze rental demand patterns to understand when and under what conditions demand changes, helping inform operations and resource allocation.' },
         ],
         did: [
           'Sourced the datasets considered by the team, with the team selecting my proposed dataset.',
@@ -1190,7 +1190,7 @@ window.SITE = {
           ],
         },
         tools: ['Python'],
-        methods: ['Data Cleaning', 'Feature Engineering', 'Linear Regression', 'Model Evaluation', 'Data Visualisation'],
+        methods: ['Data Cleaning', 'Feature Engineering', 'Linear Regression', 'Model Evaluation', 'Data Visualization'],
       },
     },
     {
@@ -1219,19 +1219,19 @@ window.SITE = {
           { label: 'Business problem', text: 'Understand how genre, audience ratings and release season relate to film profitability.' },
         ],
         did: [
-          'Analysed profit patterns across genres, ratings and release seasons.',
+          'Analyzed profit patterns across genres, ratings and release seasons.',
           'Tested correlations and developed initial business insights.',
         ],
         results: {
           label: 'Results so far',
           stats: [
-            { big: '5,438', label: 'films analysed' },
+            { big: '5,438', label: 'films analyzed' },
             { big: '$150.5M', label: 'average profit per film for Animation, the highest of any genre' },
             { big: 'r = 0.58', label: 'correlation between audience votes and profit' },
           ],
         },
         tools: ['Python'],
-        methods: ['Data Cleaning', 'Feature Engineering', 'Descriptive Statistics', 'Correlation Analysis', 'Data Visualisation'],
+        methods: ['Data Cleaning', 'Feature Engineering', 'Descriptive Statistics', 'Correlation Analysis', 'Data Visualization'],
       },
     },
     {
@@ -1256,7 +1256,7 @@ window.SITE = {
         ],
         did: [
           'Conducted interviews and transcribed them.',
-          'Coded interview data and analysed themes using NVivo.',
+          'Coded interview data and analyzed themes using NVivo.',
         ],
         results: {
           label: 'Team results',
@@ -1481,7 +1481,7 @@ window.SITE = {
       case: {
         challenge: 'Create a topical post for Onam — a festival with real cultural specificity that brands routinely flatten.',
         approach: 'Research first. Onam marks the homecoming of King Mahabali, with Onasadya feasts, boat races and pookalam flower decorations, celebrating prosperity and unity.',
-        thinking: { type: 'creative', text: 'Most festival posts fail because they use the decoration and ignore the meaning. Knowing the story behind Mahabali’s homecoming is what separates a post that belongs from one that’s just wearing the colours.' },
+        thinking: { type: 'creative', text: 'Most festival posts fail because they use the decoration and ignore the meaning. Knowing the story behind Mahabali’s homecoming is what separates a post that belongs from one that’s just wearing the colors.' },
         outcome: 'A culturally grounded topical built from research rather than clip art.',
       },
     },
@@ -1559,11 +1559,11 @@ window.SITE = {
         didLabel: 'My contribution',
         did: [
           'Researched companies using PitchBook data.',
-          'Categorised companies using a structured research framework.',
+          'Categorized companies using a structured research framework.',
           'Reviewed and documented research classifications.',
         ],
         tools: ['PitchBook', 'Excel', 'Jamovi'],
-        methods: ['Company Research', 'Data Categorisation', 'Research Documentation'],
+        methods: ['Company Research', 'Data Categorization', 'Research Documentation'],
       },
     },
     {

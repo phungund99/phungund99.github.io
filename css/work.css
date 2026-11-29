@@ -74,6 +74,7 @@
 
 /* ---------- 3 · gallery ---------- */
 .gal__ctx{font-size:15px;color:var(--ink-muted);max-width:64ch;margin-top:8px;text-wrap:pretty}
+.gal__note{font-size:13px;font-style:italic;color:var(--ink-muted);max-width:70ch;margin-top:6px;line-height:1.5;text-wrap:pretty}
 .gal__filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .gal__filters button{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;padding:7px 12px;border-radius:8px;border:1px solid var(--lavender-pale);background:var(--surface);color:var(--ink-body);transition:background .25s,border-color .25s,color .25s}
 .gal__filters button:hover{border-color:var(--violet)}

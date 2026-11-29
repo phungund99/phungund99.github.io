@@ -135,7 +135,7 @@
 
   /* ---------- state + links ----------
      #work/client            a category
-     #work/client/solgrid-inc a brand or project gallery
+     #work/client/solgrid-solar a brand or project gallery
      Old #project/<id> links still land on the right gallery. */
   var state = { cat: null, key: null, post: null };
   var catsEl, stage;
@@ -485,16 +485,17 @@
       '<div class="view__h"><h3>' + esc(c.label) + '</h3><p>' + plural(n, 'project', 'projects') +
         (c.groupBy === 'brand' ? ' across ' + plural(gs.length, 'brand', 'brands') : '') + '</p></div>' +
       '<div class="tiles">' + gs.map(function (g) {
-        var cov = coverOf(g);
+        /* Analytics & Projects: every tile shows just the project name, no picture */
+        var cov = c.id === 'analytics' ? null : coverOf(g);
         return '<button type="button" class="tile' + (g.draft ? ' is-draft' : '') + '" data-k="' + esc(g.key) + '" data-cursor="view">' +
           '<span class="tile__cover' + (cov && cov.portrait ? ' is-portrait' : '') + '">' + (cov
             ? '<img src="' + esc(cov.src) + '" alt="" loading="lazy" decoding="async">'
-            : '<b>' + esc(g.name) + '</b>') +
+            : '<b>' + esc(c.id === 'analytics' && g.projects[0].tileTitle || g.name) + '</b>') +
             (g.draft ? '<em class="tile__draft">Draft</em>' : '') + '</span>' +
-          '<span class="tile__body"><span class="tile__name">' + esc(c.id === 'analytics' && g.projects[0].tileTitle || g.name) + '</span>' +
+          (c.id === 'analytics' ? '' : '<span class="tile__body"><span class="tile__name">' + esc(g.name) + '</span>' +
             (c.id === 'analytics' ? '' : '<span class="tile__meta">' + esc(g.sub) + (g.agency ? (g.sub ? ' · ' : '') + 'via ' + esc(g.agency) : '') + '</span>') +
             (c.groupBy === 'brand' ? '<span class="tile__count">' + plural(g.projects.length, 'project', 'projects') + '</span>' : '') +
-          '</span></button>';
+          '</span>') + '</button>';
       }).join('') + '</div></div>';
   }
 
@@ -512,7 +513,9 @@
         [single ? '' : plural(g.projects.length, 'project', 'projects'),
          total ? plural(total, 'item', 'items') : ''].filter(Boolean).join(' · ') + '</p></div>' +
       /* a project with a write-up opens with its own description instead */
-      (single && g.projects[0].context && !g.projects[0].story ? '<p class="gal__ctx">' + esc(g.projects[0].context) + '</p>' : '');
+      (single && g.projects[0].context && !g.projects[0].story ? '<p class="gal__ctx">' + esc(g.projects[0].context) + '</p>' : '') +
+      /* an optional note about my part, set as brandNote on any of the brand's projects */
+      (function () { var p = g.projects.filter(function (x) { return x.brandNote; })[0]; return p ? '<p class="gal__note">' + esc(p.brandNote) + '</p>' : ''; })();
 
     /* (projects with a write-up show their visuals together, unfiltered) */
     if (types.length > 1 && !(single && g.projects[0].story)) {

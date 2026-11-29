@@ -318,8 +318,10 @@ window.SITE = {
     {
       id: 'solgrid-static',
       category: 'client',
-      brand: 'Solgrid Inc.',
-      client: 'Solgrid Inc.',
+      /* a small italic note under the brand name, describing my part in this work */
+      brandNote: 'My role: the ideation and strategy behind this work, plus the design of several creatives. The videos were edited with my team, built on concepts I developed.',
+      brand: 'Solgrid Solar',
+      client: 'Solgrid Solar',
       title: 'Meta ads & static posts',
       industry: 'Clean Energy',
       context: '',
@@ -357,8 +359,8 @@ window.SITE = {
     {
       id: 'solgrid-educational',
       category: 'client',
-      brand: 'Solgrid Inc.',
-      client: 'Solgrid Inc.',
+      brand: 'Solgrid Solar',
+      client: 'Solgrid Solar',
       title: 'Educational Posts',
       industry: 'Clean Energy',
       context: '',
@@ -416,8 +418,8 @@ window.SITE = {
     {
       id: 'solgrid-videos',
       category: 'client',
-      brand: 'Solgrid Inc.',
-      client: 'Solgrid Inc.',
+      brand: 'Solgrid Solar',
+      client: 'Solgrid Solar',
       title: 'Reels / Videos',
       industry: 'Clean Energy',
       context: '',
@@ -535,8 +537,8 @@ window.SITE = {
     {
       id: 'solgrid-collateral',
       category: 'client',
-      brand: 'Solgrid Inc.',
-      client: 'Solgrid Inc.',
+      brand: 'Solgrid Solar',
+      client: 'Solgrid Solar',
       title: 'Marketing Collateral & Resources',
       industry: 'Clean Energy',
       context: '',
@@ -748,8 +750,8 @@ window.SITE = {
     {
       id: 'solgrid-website',
       category: 'client',
-      brand: 'Solgrid Inc.',
-      client: 'Solgrid Inc.',
+      brand: 'Solgrid Solar',
+      client: 'Solgrid Solar',
       title: 'Website Improvements · Before & After',
       industry: 'Clean Energy',
       layout: 'beforeafter',
@@ -792,8 +794,8 @@ window.SITE = {
     {
       id: 'solgrid-instagram',
       category: 'client',
-      brand: 'Solgrid Inc.',
-      client: 'Solgrid Inc.',
+      brand: 'Solgrid Solar',
+      client: 'Solgrid Solar',
       title: 'Instagram Analytics & Lead Generation',
       industry: 'Clean Energy',
       layout: 'analytics',
@@ -1279,7 +1281,7 @@ window.SITE = {
         methods: ['Qualitative Research', 'Interviewing', 'Open Coding', 'Axial Coding', 'Thematic Analysis', 'Video Editing', 'Video Production', 'Creative Ideation'],
         video: { src: 'assets/work/analytics/marketing-research/final-video.mp4',
                  poster: 'assets/work/analytics/marketing-research/final-video-poster.jpg',
-                 title: 'Final video.', desc: 'I led the creative concept, recording, choice of visuals and editing.' },
+                 title: 'Final video.', desc: 'Made as a team. I shaped the creative concept and worked on the recording and edit.' },
       },
     },
 

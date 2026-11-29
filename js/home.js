@@ -111,9 +111,15 @@
   '</div></section>' +
 
   /* 2 · introduction, lighting up word by word */
-  '<section class="say" id="intro"><div class="say__in"><div class="say__text">' +
-    '<p data-words>' + wordsHTML(h.sub, h.highlight) + '</p>' +
-    '<p class="say__line">' + esc(h.bottomLine) + '</p></div></div></section>' +
+  '<section class="say" id="intro"><div class="say__in">' +
+    ((h.principles || []).length ? '<aside class="tenets" aria-label="' + esc(h.principlesLabel || 'How I work') + '"><p class="tenets__k">' + esc(h.principlesLabel || 'How I work') + '</p><ol>' +
+      h.principles.map(function (t, i) {
+        return '<li class="tenet" data-tenet><span class="tenet__n">0' + (i + 1) + '</span><b>' + esc(t.title) + '</b><span class="tenet__l">' + esc(t.line) + '</span></li>'; }).join('') +
+    '</ol></aside>' : '') +
+    '<div class="say__text">' +
+    '<p data-words>' + wordsHTML(h.sub, h.highlight) + '</p></div>' +
+    /* the nudge onward comes last: after the three tenets, before About */
+    '<p class="say__line">' + esc(h.bottomLine) + '</p></div></section>' +
 
   /* 3 · a little about me: the road */
   '<section class="about" id="about"><div class="about__head rv"><h2 class="h2">' + esc(A.headline) + '</h2><p>' + esc(A.subline) + '</p></div>' +
@@ -245,6 +251,7 @@
 
   /* ---------- scroll-linked: words light up, the journey slides ---------- */
   var words = [].slice.call(document.querySelectorAll('[data-words] .w'));
+  var tenets = [].slice.call(document.querySelectorAll('[data-tenet]'));
   var say = document.querySelector('.say'), exp = document.querySelector('.exp'), slots = [].slice.call(document.querySelectorAll('.exp .slot'));
   /* the expertise sequence holds on larger screens only (as on the live site) */
   var SEQ = !REDUCED && window.matchMedia('(min-width:768px) and (min-height:600px)').matches && slots.length > 1;
@@ -252,11 +259,13 @@
   function clamp(x) { return Math.max(0, Math.min(1, x)); }
   function onScroll() {
     var vh = window.innerHeight;
-    if (REDUCED) { words.forEach(function (w) { w.classList.add('on'); }); return; }
+    if (REDUCED) { words.concat(tenets).forEach(function (w) { w.classList.add('on'); }); return; }
     var r = say.getBoundingClientRect();
     var p = clamp((vh * .8 - r.top) / (r.height * .9));
     var n = Math.round(p * words.length);
     words.forEach(function (w, i) { w.classList.toggle('on', i < n); });
+    /* the three tenets light up as the reading gets a third, two thirds and all the way through */
+    tenets.forEach(function (t, k) { t.classList.toggle('on', p >= (k + 1) / (tenets.length + .4)); });
     if (SEQ) {
       /* card 1 is in place; each next card climbs in a little behind the one
          before (start 0.7 apart, 1 long, then a short hold), like a staircase */

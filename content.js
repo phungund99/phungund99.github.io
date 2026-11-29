@@ -60,6 +60,15 @@ window.SITE = {
     ctaSecondary: { label: 'Explore my Work', href: '#work' },
     bottomLine: 'You made it this far. You might as well see what I’ve been working on.',
 
+    /* three things I work by: they sit to the left of the introduction
+       and light up one by one as it is read. Title short, line shorter. */
+    principlesLabel: 'How I work',
+    principles: [
+      { title: 'Context is everything.', line: 'Tell me the why. The how gets easier.' },
+      { title: 'Consistency compounds.', line: 'Done once is a task. Done every time is a result.' },
+      { title: 'Say it clearly.',        line: 'Clear communication keeps everyone moving toward the same goal.' },
+    ],
+
     /* Photo on the right of the landing page. Drop a JPG or PNG into
        assets/img/ and put the path here.
        e.g. photo: 'assets/img/priya.jpg'
